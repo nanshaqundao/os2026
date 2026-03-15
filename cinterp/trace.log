@@ -1,0 +1,1433 @@
+=== EXECUTION TRACE START ===
+
+State      :
+  (No local variables)
+
+Transition : hello.c:73 -> myprintf("The answer is %d\n", 42);
+
+State      :
+  ap[0].fp_offset = 0
+  ap[0].gp_offset = 2
+  ap[0].overflow_arg_area = 0x1c
+  ap[0].reg_save_area = 0x20
+  c = -1 '\377'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:28 -> void myprintf(const char *fmt, ...) {
+
+State      :
+  ap[0].fp_offset = 0
+  ap[0].gp_offset = 2
+  ap[0].overflow_arg_area = 0x1c
+  ap[0].reg_save_area = 0x20
+  c = -1 '\377'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:34 -> va_start(ap, fmt);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = -1 '\377'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556004
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 84 'T'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556005
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 104 'h'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556006
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556007
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556008
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 97 'a'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x555555556009
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 110 'n'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600a
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600b
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 119 'w'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600c
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 101 'e'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600d
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 114 'r'
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600e
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x55555555600f
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 105 'i'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556010
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 115 's'
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556011
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556012
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 32 ' '
+  d = 32767
+  fmt = 0x555555556012
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 37 '%'
+  d = 32767
+  fmt = 0x555555556012
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 37 '%'
+  d = 32767
+  fmt = 0x555555556012
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 37 '%'
+  d = 32767
+  fmt = 0x555555556012
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:46 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 37 '%'
+  d = 32767
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:47 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 32767
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:48 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 32767
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:52 -> if (c == 's') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 32767
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:58 -> if (c == 'd') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 8
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 32767
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:59 -> d = va_arg(ap, int);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 42
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:60 -> print_num(d);
+
+State      :
+  digit = 21845
+  n = 42
+  q = 0
+  r = 1431666104
+
+Transition : hello.c:15 -> if (n < 0) {
+
+State      :
+  digit = 21845
+  n = 42
+  q = 0
+  r = 1431666104
+
+Transition : hello.c:19 -> q = n / 10;
+
+State      :
+  digit = 21845
+  n = 42
+  q = 4
+  r = 1431666104
+
+Transition : hello.c:20 -> if (q != 0) {
+
+State      :
+  digit = 21845
+  n = 42
+  q = 4
+  r = 1431666104
+
+Transition : hello.c:21 -> print_num(q);
+
+State      :
+  digit = 32767
+  n = 4
+  q = 32767
+  r = -137847344
+
+Transition : hello.c:15 -> if (n < 0) {
+
+State      :
+  digit = 32767
+  n = 4
+  q = 32767
+  r = -137847344
+
+Transition : hello.c:19 -> q = n / 10;
+
+State      :
+  digit = 32767
+  n = 4
+  q = 0
+  r = -137847344
+
+Transition : hello.c:20 -> if (q != 0) {
+
+State      :
+  digit = 32767
+  n = 4
+  q = 0
+  r = -137847344
+
+Transition : hello.c:23 -> r = n % 10;
+
+State      :
+  digit = 32767
+  n = 4
+  q = 0
+  r = 4
+
+Transition : hello.c:24 -> digit = '0' + r;
+
+State      :
+  digit = 52
+  n = 4
+  q = 0
+  r = 4
+
+Transition : hello.c:25 -> putchar(digit);
+
+State      :
+  digit = 52
+  n = 4
+  q = 0
+  r = 4
+
+Transition : hello.c:26 -> }
+
+State      :
+  digit = 21845
+  n = 42
+  q = 4
+  r = 1431666104
+
+Transition : hello.c:23 -> r = n % 10;
+
+State      :
+  digit = 21845
+  n = 42
+  q = 4
+  r = 2
+
+Transition : hello.c:24 -> digit = '0' + r;
+
+State      :
+  digit = 50
+  n = 42
+  q = 4
+  r = 2
+
+Transition : hello.c:25 -> putchar(digit);
+
+State      :
+  digit = 50
+  n = 42
+  q = 4
+  r = 2
+
+Transition : hello.c:26 -> }
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 42
+  fmt = 0x555555556013
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:61 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:62 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 100 'd'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:41 -> if (c != '%') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:42 -> putchar(c);
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556014
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:43 -> fmt = fmt + 1;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556015
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:44 -> continue;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 10 '\n'
+  d = 42
+  fmt = 0x555555556015
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:37 -> c = *fmt;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 0 '\000'
+  d = 42
+  fmt = 0x555555556015
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:38 -> if (c == '\0') {
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 0 '\000'
+  d = 42
+  fmt = 0x555555556015
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:39 -> break;
+
+State      :
+  ap[0].fp_offset = 48
+  ap[0].gp_offset = 16
+  ap[0].overflow_arg_area = 0x7fffffffd8c0
+  ap[0].reg_save_area = 0x7fffffffd800
+  c = 0 '\000'
+  d = 42
+  fmt = 0x555555556015
+  s = 0x7ffff7fdeddb
+
+Transition : hello.c:70 -> }
+
+State      :
+  (No local variables)
+
+Transition : hello.c:74 -> return 0;
+
+State      :
+  (No local variables)
+
+Transition : hello.c:75 -> }
+
